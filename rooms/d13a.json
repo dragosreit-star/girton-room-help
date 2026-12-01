@@ -1,0 +1,132 @@
+{
+  "id": "d13a",
+  "name": "Meeting Room D13a",
+  "short": "D13a",
+  "building": "Bottom Woodlands",
+  "capacity": {
+    "range": "6",
+    "layouts": {
+      "boardroom": 6
+    },
+    "note": "Six people around the boardroom table"
+  },
+  "quick_connect": [
+    {
+      "title": "Plug in the HDMI cable",
+      "steps": [
+        "Please plug the HDMI cable into your laptop.",
+        "Your laptop appears on the screen within a few seconds.",
+        "There is nothing to switch on or select. Sound comes from the screen's own speakers."
+      ],
+      "works_for": [
+        "Windows",
+        "Mac"
+      ],
+      "icon": "hdmi"
+    }
+  ],
+  "av": [
+    {
+      "item": "Display",
+      "detail": "50\" iiyama screen on the wall",
+      "note": "Switches itself on at 07:00 and off at midnight. Shows a welcome picture when nothing is plugged in. Sound comes from the screen's own speakers",
+      "icon": "display",
+      "short_detail": "50\" iiyama screen",
+      "short_note": "On from 07:00 to midnight; shows a welcome picture when idle"
+    },
+    {
+      "item": "HDMI cable",
+      "detail": "One HDMI cable for your laptop",
+      "note": "Plug it in and your laptop appears on the screen. Laptops with only USB-C will need their own HDMI adapter",
+      "icon": "usb",
+      "short_detail": "One HDMI cable",
+      "short_note": "Plug in and your screen appears"
+    },
+    {
+      "item": "Flipchart",
+      "detail": "Flipchart in the room",
+      "note": "For paper and pens, please use the Help button",
+      "icon": "layout",
+      "short_detail": "Flipchart",
+      "short_note": "Paper and pens: please use Help"
+    }
+  ],
+  "howto": [
+    {
+      "title": "No picture on the screen",
+      "steps": [
+        "Please check that the HDMI cable is pushed in firmly at both ends: the laptop and the screen.",
+        "On Windows, press Win + P and choose Duplicate.",
+        "On a Mac, please check System Settings, then Displays, to make sure the screen has been found.",
+        "If your laptop only has USB-C ports, you will need your own USB-C to HDMI adapter.",
+        "Still nothing: please use the Help button at the top of this page and we will be happy to help."
+      ],
+      "open": true
+    },
+    {
+      "title": "No sound",
+      "steps": [
+        "Please choose the screen as the sound output on your laptop (click the speaker icon and pick the screen from the list).",
+        "Please check that the volume on your laptop is turned up and not muted."
+      ]
+    },
+    {
+      "title": "Leaving the room",
+      "steps": [
+        "Please unplug the HDMI cable and leave it on the table.",
+        "The screen returns to the welcome picture by itself, so there is no need to switch anything off."
+      ]
+    }
+  ],
+  "fire": {
+    "nearest_exit": "Along the Woodlands corridor and out through the Woodlands door.",
+    "assembly_label": "Assembly point:"
+  },
+  "contacts": [
+    {
+      "label": "House Services",
+      "detail": "Weekdays 07:00–16:30, weekends 07:00–10:30",
+      "email": "dr450@cam.ac.uk"
+    },
+    {
+      "label": "Porters' Lodge",
+      "detail": "24 hours",
+      "phone": "01223 338 999"
+    }
+  ],
+  "help": {
+    "urgency": [
+      {
+        "id": "now",
+        "label": "Event is on – I need someone now"
+      },
+      {
+        "id": "later",
+        "label": "Not urgent – can wait"
+      }
+    ],
+    "problems": [
+      "No picture on the screen",
+      "No sound",
+      "HDMI cable missing or damaged",
+      "I need an adapter",
+      "Flipchart paper or pens",
+      "Something else"
+    ],
+    "comment_placeholder": "What is happening? Room and issue only – no names, please.",
+    "callback": {
+      "ask": true,
+      "label": "Phone number if you would like a call back (optional)"
+    },
+    "confirmation": "Thank you – House Services have been told. If nobody has arrived in 10 minutes, please ring the Porters' Lodge on 01223 338 999.",
+    "routing": "Inside staff hours (config.staff_hours): Teams channel + email. Outside: email only, with a line saying when House Services are next in.",
+    "out_of_hours_text": "House Services are not on duty right now. Your email will be seen from 07:00; for anything urgent please ring the Porters' Lodge on 01223 338 999."
+  },
+  "welcome": {
+    "headline": "Welcome to D13a",
+    "sub": "Let's get you connected.",
+    "connect_hint": "Just plug in the HDMI cable"
+  },
+  "photos": {},
+  "quick_connect_footer": "Nothing to switch on or select: the screen finds your laptop by itself."
+}
